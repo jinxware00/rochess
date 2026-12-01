@@ -1,0 +1,69 @@
+{
+  "magnus": {
+    "name": "Magnus Carlsen",
+    "aliases": [
+      "Carlsen, Magnus",
+      "Carlsen, M",
+      "Magnus Carlsen"
+    ],
+    "archive": "Carlsen",
+    "chesscom": "magnuscarlsen"
+  },
+  "levy": {
+    "name": "Levy Rozman",
+    "aliases": [
+      "Rozman, Levy",
+      "Levy Rozman"
+    ],
+    "chesscom": "gothamchess"
+  },
+  "hikaru": {
+    "name": "Hikaru Nakamura",
+    "aliases": [
+      "Nakamura, Hikaru",
+      "Nakamura, Hi",
+      "Nakamura, H",
+      "Hikaru Nakamura"
+    ],
+    "archive": "Nakamura"
+  },
+  "kasparov": {
+    "name": "Garry Kasparov",
+    "aliases": [
+      "Kasparov, Garry",
+      "Kasparov, Gary",
+      "Kasparov, G",
+      "Garry Kasparov",
+      "Kasparov, Garri"
+    ],
+    "archive": "Kasparov"
+  },
+  "karpov": {
+    "name": "Anatoly Karpov",
+    "aliases": [
+      "Karpov, Anatoly",
+      "Karpov, Ana",
+      "Karpov, An",
+      "Anatoly Karpov"
+    ],
+    "archive": "Karpov"
+  },
+  "tal": {
+    "name": "Mikhail Tal",
+    "aliases": [
+      "Tal, Mikhail",
+      "Mikhail Tal",
+      "Tal, Mihail"
+    ],
+    "archive": "Tal"
+  },
+  "capablanca": {
+    "name": "José Raúl Capablanca",
+    "aliases": [
+      "Capablanca, Jose Raul",
+      "Jose Raul Capablanca",
+      "Capablanca, Jose"
+    ],
+    "archive": "Capablanca"
+  }
+}

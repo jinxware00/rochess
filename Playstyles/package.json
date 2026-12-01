@@ -1,0 +1,17 @@
+{
+  "name": "rochess-playstyles",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "train": "node train.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0"
+  }
+}
